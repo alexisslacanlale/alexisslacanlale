@@ -1,4 +1,4 @@
-# Hi, I'm Alexiss
+# Hi, I'm Alex
 
 **Business & Product Builder | Data Analyst | Systems Architect**
 
